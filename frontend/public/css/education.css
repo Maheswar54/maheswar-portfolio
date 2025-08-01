@@ -1,0 +1,52 @@
+.education-section {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #988080;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.education-item {
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+}
+
+.education-item:last-child {
+  border-bottom: none;
+}
+
+.education-item-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.college-image img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.college-details {
+  flex: 1;
+}
+
+.college-details h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.college-details .degree,
+.college-details .dates {
+  font-size: 14px;
+  color: #666;
+  margin-top: 4px;
+}
+.education-item p {
+  margin: 10px 0;
+  color: #555;
+}       

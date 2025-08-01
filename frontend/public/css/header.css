@@ -1,0 +1,96 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header Styling */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d1117;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* Nav Styling */
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Nav List */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+/* Nav Links */
+.nav-list a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #d9d6c9; /* Light gray text */
+  transition: color 0.3s ease;
+  font-size: 1rem;
+  position: relative;
+}
+
+/* Hover Effects */
+.nav-list a:hover {
+  color: #58a6ff; /* GitHub blue */
+}
+
+.nav-list a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #58a6ff;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.3s;
+}
+
+.nav-list a:hover::after {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.logo img {
+  height: 48px;
+  width: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.logo span {
+  color: #ffffff;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}

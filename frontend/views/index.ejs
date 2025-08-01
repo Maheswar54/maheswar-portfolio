@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="/css/header.css" />
+  <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/body.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+    <style>
+   
+
+    .summary {
+      max-width: 800px;
+      margin: 80px auto;
+      padding: 20px;
+      font-size: 1.2rem;
+      background-color: rgba(255, 255, 255, 0.03);
+      border-left: 4px solid #58a6ff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      color: #d1d5db;
+      text-align: center;
+    }
+
+    .summary span.highlight {
+      color: #58a6ff;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+    <!-- Give portfolio code-->
+     <%- include('header') %>
+   <p class="summary">
+    Motivated Information Technology student with a basic foundation in the
+    <span class="highlight">(MERN stack: MongoDB, Express.js, React, Node.js)</span> and full-stack development.
+    Proficient in <span class="highlight">(MongoDB fundamentals)</span>, eager to apply skills in dynamic web application development.
+    Committed to continuous learning and professional growth in the <span class="highlight">(tech industry)</span>.
+  </p>
+
+    
+    <%- include('footer') %>
+</body>
+
+</html>
